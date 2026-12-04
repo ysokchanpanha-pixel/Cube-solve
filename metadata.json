@@ -1,0 +1,6 @@
+{
+  "name": "Cube Master",
+  "description": "3x3 Rubik's Cube solver featuring real camera scanning, Two-Phase Kociemba solving engine, interactive 3D visualization, speedcubing practice timer, and beginner tutorials.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
